@@ -1,0 +1,2 @@
+# script
+my first script
